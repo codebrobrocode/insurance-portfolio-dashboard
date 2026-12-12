@@ -1,0 +1,501 @@
+Policy_ID,Policy_Date,Year,Month,Policy_Type,Region,Risk_Level,Annual_Premium,Claim_Amount,Claim_Status,Agent_Name,Customer_Age,Years_As_Customer,Has_Claim
+POL-00001,2/18/2024,2024,February,Home,South,High,2459.74,2720.87,Rejected,Fatima Al-Hassan,26,10,Yes
+POL-00002,5/16/2024,2024,May,Health,West,High,3302.59,0,No Claim,Chukwudi Eze,45,11,No
+POL-00003,8/6/2023,2023,August,Health,West,High,3338.38,3855.48,Approved,Fatima Al-Hassan,46,1,Yes
+POL-00004,10/3/2023,2023,October,Travel,North,Medium,778.01,0,No Claim,Chukwudi Eze,26,8,No
+POL-00005,6/15/2024,2024,June,Health,Central,Medium,2331.61,2056.86,Approved,Adaeze Okonkwo,32,9,Yes
+POL-00006,11/7/2024,2024,November,Health,North,Low,1905.84,0,No Claim,Adaeze Okonkwo,47,2,No
+POL-00007,3/11/2024,2024,March,Auto,South,Medium,1757.18,1809.88,Rejected,Adaeze Okonkwo,49,5,Yes
+POL-00008,7/12/2024,2024,July,Home,South,Medium,2168.88,2103.67,Approved,Tunde Fashola,47,2,Yes
+POL-00009,4/9/2023,2023,April,Auto,South,Medium,1976.8,2028.37,Approved,Fatima Al-Hassan,35,5,Yes
+POL-00010,5/1/2023,2023,May,Life,South,High,1950.48,2097.54,Approved,Emeka Nwachukwu,72,7,Yes
+POL-00011,1/31/2024,2024,January,Home,East,High,2434.24,2809.51,Approved,Emeka Nwachukwu,62,4,Yes
+POL-00012,10/31/2024,2024,October,Life,North,High,1840.26,0,No Claim,Yusuf Bello,64,12,No
+POL-00013,9/13/2023,2023,September,Home,East,Medium,2153.01,1860.06,Rejected,Emeka Nwachukwu,41,8,Yes
+POL-00014,6/30/2024,2024,June,Health,East,Medium,2356.48,0,No Claim,Ngozi Dike,60,3,No
+POL-00015,10/17/2023,2023,October,Home,Central,High,2441.13,2614.59,Approved,Tunde Fashola,33,11,Yes
+POL-00016,11/14/2024,2024,November,Health,East,High,3271.64,0,No Claim,Amaka Obi,35,7,No
+POL-00017,12/20/2023,2023,December,Home,North,Low,1530.44,1277.09,Rejected,Chukwudi Eze,49,4,Yes
+POL-00018,9/28/2023,2023,September,Home,West,High,2444.15,2727.92,Pending,Ngozi Dike,47,5,Yes
+POL-00019,1/14/2024,2024,January,Travel,Central,High,976.35,1130.47,Approved,Ngozi Dike,42,3,Yes
+POL-00020,5/14/2023,2023,May,Home,West,Medium,1943.94,1980.62,Approved,Fatima Al-Hassan,51,10,Yes
+POL-00021,10/2/2024,2024,October,Home,South,Low,1869.04,0,No Claim,Chukwudi Eze,28,6,No
+POL-00022,5/20/2024,2024,May,Auto,East,High,2372.58,0,No Claim,Adaeze Okonkwo,61,1,No
+POL-00023,8/19/2024,2024,August,Life,West,Medium,1390.85,0,No Claim,Fatima Al-Hassan,46,1,No
+POL-00024,2/18/2023,2023,February,Life,Central,Low,1187.92,0,No Claim,Ngozi Dike,65,7,No
+POL-00025,8/24/2023,2023,August,Health,North,Medium,2290.94,0,No Claim,Fatima Al-Hassan,25,9,No
+POL-00026,7/22/2023,2023,July,Travel,South,High,1071.74,0,No Claim,Yusuf Bello,26,12,No
+POL-00027,11/25/2024,2024,November,Auto,South,Low,1543.87,1239.03,Rejected,Fatima Al-Hassan,35,10,Yes
+POL-00028,9/14/2024,2024,September,Travel,South,Medium,862.89,0,No Claim,Adaeze Okonkwo,48,4,No
+POL-00029,11/11/2023,2023,November,Health,North,Low,2098.3,0,No Claim,Tunde Fashola,21,4,No
+POL-00030,1/21/2024,2024,January,Auto,South,High,2449.05,0,No Claim,Tunde Fashola,26,3,No
+POL-00031,6/20/2023,2023,June,Home,East,Medium,2035.72,0,No Claim,Yusuf Bello,22,5,No
+POL-00032,6/12/2023,2023,June,Health,North,Medium,2299.25,0,No Claim,Ngozi Dike,72,2,No
+POL-00033,2/11/2023,2023,February,Life,South,High,2085.17,0,No Claim,Yusuf Bello,72,1,No
+POL-00034,1/21/2024,2024,January,Life,Central,Low,1324.38,1155.68,Approved,Fatima Al-Hassan,70,4,Yes
+POL-00035,6/28/2023,2023,June,Travel,West,Low,644.88,560.21,Pending,Chukwudi Eze,33,3,Yes
+POL-00036,7/4/2023,2023,July,Life,North,Medium,1523.93,0,No Claim,Fatima Al-Hassan,21,11,No
+POL-00037,2/6/2023,2023,February,Travel,West,Medium,746.5,705.92,Approved,Emeka Nwachukwu,31,4,Yes
+POL-00038,8/9/2024,2024,August,Home,South,High,2566.9,2945.85,Approved,Emeka Nwachukwu,64,5,Yes
+POL-00039,6/21/2023,2023,June,Travel,Central,High,984.83,0,No Claim,Emeka Nwachukwu,64,12,No
+POL-00040,3/7/2024,2024,March,Home,Central,High,2465.64,2513.49,Rejected,Emeka Nwachukwu,23,7,Yes
+POL-00041,3/5/2023,2023,March,Life,South,Low,1194.7,0,No Claim,Ngozi Dike,63,5,No
+POL-00042,1/11/2023,2023,January,Travel,Central,Medium,836.11,734.49,Approved,Chukwudi Eze,49,1,Yes
+POL-00043,1/28/2023,2023,January,Life,South,Low,1360.38,1049.9,Approved,Emeka Nwachukwu,70,2,Yes
+POL-00044,1/23/2023,2023,January,Auto,South,Low,1482.13,1316.55,Rejected,Chukwudi Eze,26,12,Yes
+POL-00045,1/14/2024,2024,January,Home,West,High,2739.19,0,No Claim,Amaka Obi,37,6,No
+POL-00046,12/30/2024,2024,December,Life,North,Medium,1369.33,1333.98,Approved,Chukwudi Eze,60,4,Yes
+POL-00047,8/6/2023,2023,August,Home,West,High,2653,2662.39,Approved,Adaeze Okonkwo,72,12,Yes
+POL-00048,3/28/2024,2024,March,Home,East,High,2654.59,0,No Claim,Chukwudi Eze,27,5,No
+POL-00049,2/12/2024,2024,February,Health,North,High,3091.15,0,No Claim,Ngozi Dike,59,2,No
+POL-00050,12/14/2024,2024,December,Auto,North,High,2402.83,0,No Claim,Emeka Nwachukwu,33,7,No
+POL-00051,11/9/2024,2024,November,Travel,Central,Low,628.51,465.56,Pending,Adaeze Okonkwo,39,3,Yes
+POL-00052,5/19/2023,2023,May,Life,South,High,1795.83,0,No Claim,Amaka Obi,69,7,No
+POL-00053,1/31/2024,2024,January,Auto,North,Medium,1710.07,0,No Claim,Ngozi Dike,31,5,No
+POL-00054,5/7/2023,2023,May,Auto,Central,Low,1521.88,1153.82,Pending,Ngozi Dike,53,5,Yes
+POL-00055,4/3/2024,2024,April,Life,Central,Medium,1487.83,1302.97,Approved,Fatima Al-Hassan,59,9,Yes
+POL-00056,3/14/2023,2023,March,Health,Central,Medium,2435,2264.33,Approved,Fatima Al-Hassan,26,7,Yes
+POL-00057,4/13/2024,2024,April,Auto,North,Low,1643.02,1229.54,Approved,Chukwudi Eze,40,3,Yes
+POL-00058,7/22/2024,2024,July,Health,North,High,3009.95,0,No Claim,Emeka Nwachukwu,34,5,No
+POL-00059,2/19/2024,2024,February,Life,Central,Low,1312.92,1061.43,Approved,Tunde Fashola,41,12,Yes
+POL-00060,7/20/2024,2024,July,Health,South,High,3256.26,0,No Claim,Amaka Obi,59,6,No
+POL-00061,7/24/2024,2024,July,Health,Central,High,2820.82,0,No Claim,Ngozi Dike,43,3,No
+POL-00062,5/12/2023,2023,May,Home,North,Low,1854.71,0,No Claim,Yusuf Bello,44,3,No
+POL-00063,7/20/2024,2024,July,Life,North,High,1767.84,0,No Claim,Ngozi Dike,48,4,No
+POL-00064,10/12/2024,2024,October,Health,North,Low,2029.74,1641.7,Rejected,Emeka Nwachukwu,45,5,Yes
+POL-00065,4/18/2023,2023,April,Health,East,Low,1942.79,1361.7,Approved,Emeka Nwachukwu,59,11,Yes
+POL-00066,10/24/2023,2023,October,Life,West,Low,1317.58,0,No Claim,Fatima Al-Hassan,29,5,No
+POL-00067,12/19/2024,2024,December,Auto,Central,High,2172.65,2361.33,Approved,Ngozi Dike,43,1,Yes
+POL-00068,5/18/2024,2024,May,Health,West,High,3119.87,3199.03,Rejected,Emeka Nwachukwu,25,6,Yes
+POL-00069,7/28/2024,2024,July,Health,East,High,2848.33,0,No Claim,Adaeze Okonkwo,67,12,No
+POL-00070,1/16/2023,2023,January,Home,South,High,2598.24,0,No Claim,Tunde Fashola,34,12,No
+POL-00071,2/15/2023,2023,February,Travel,South,Low,637.09,555.68,Rejected,Amaka Obi,22,12,Yes
+POL-00072,2/3/2023,2023,February,Life,North,High,2022.74,0,No Claim,Adaeze Okonkwo,44,8,No
+POL-00073,5/20/2023,2023,May,Life,Central,Medium,1557.42,1580.3,Approved,Fatima Al-Hassan,47,11,Yes
+POL-00074,9/28/2023,2023,September,Health,Central,Medium,2563.6,2686.46,Approved,Tunde Fashola,21,9,Yes
+POL-00075,6/26/2023,2023,June,Auto,East,Low,1653.71,0,No Claim,Fatima Al-Hassan,66,1,No
+POL-00076,6/13/2023,2023,June,Travel,South,Medium,771.5,696.69,Approved,Ngozi Dike,56,8,Yes
+POL-00077,4/20/2024,2024,April,Life,West,High,2040.29,2059.98,Approved,Yusuf Bello,63,10,Yes
+POL-00078,6/7/2023,2023,June,Home,South,High,2752.55,2926.64,Pending,Emeka Nwachukwu,66,2,Yes
+POL-00079,4/2/2023,2023,April,Health,South,Medium,2626.57,0,No Claim,Fatima Al-Hassan,35,6,No
+POL-00080,3/24/2023,2023,March,Health,North,High,2861.76,0,No Claim,Adaeze Okonkwo,34,12,No
+POL-00081,9/26/2023,2023,September,Home,East,High,2837.17,0,No Claim,Adaeze Okonkwo,61,7,No
+POL-00082,9/2/2024,2024,September,Home,East,Medium,2049.19,2025.05,Approved,Fatima Al-Hassan,49,8,Yes
+POL-00083,7/7/2023,2023,July,Home,Central,Medium,2014.3,0,No Claim,Ngozi Dike,70,2,No
+POL-00084,5/10/2024,2024,May,Auto,West,Low,1482.71,1167.18,Rejected,Emeka Nwachukwu,29,2,Yes
+POL-00085,7/14/2024,2024,July,Home,Central,Low,1572.95,0,No Claim,Emeka Nwachukwu,29,4,No
+POL-00086,9/17/2023,2023,September,Auto,East,High,2554.43,0,No Claim,Adaeze Okonkwo,23,4,No
+POL-00087,8/13/2023,2023,August,Travel,South,Low,637.01,490.81,Approved,Adaeze Okonkwo,39,1,Yes
+POL-00088,10/23/2024,2024,October,Home,North,Low,1809.49,0,No Claim,Adaeze Okonkwo,34,7,No
+POL-00089,10/17/2023,2023,October,Life,East,Low,1232.74,1021.84,Approved,Tunde Fashola,55,10,Yes
+POL-00090,4/3/2023,2023,April,Life,North,Low,1328.99,0,No Claim,Amaka Obi,65,12,No
+POL-00091,1/4/2023,2023,January,Health,East,Medium,2443,0,No Claim,Yusuf Bello,41,12,No
+POL-00092,9/29/2023,2023,September,Home,South,High,2685.97,0,No Claim,Chukwudi Eze,55,2,No
+POL-00093,3/31/2023,2023,March,Home,North,Low,1567.89,1198.14,Rejected,Chukwudi Eze,56,5,Yes
+POL-00094,7/29/2024,2024,July,Home,South,High,2792.44,3235.5,Approved,Adaeze Okonkwo,66,10,Yes
+POL-00095,11/17/2024,2024,November,Auto,North,Low,1470.39,1071.9,Approved,Adaeze Okonkwo,36,6,Yes
+POL-00096,9/2/2023,2023,September,Auto,South,Medium,1955.86,0,No Claim,Amaka Obi,26,9,No
+POL-00097,6/30/2023,2023,June,Auto,Central,High,2254.23,2695.26,Rejected,Chukwudi Eze,34,7,Yes
+POL-00098,6/5/2024,2024,June,Home,East,Medium,1978.53,1886.96,Pending,Chukwudi Eze,50,12,Yes
+POL-00099,7/30/2023,2023,July,Auto,Central,High,2187.78,0,No Claim,Adaeze Okonkwo,38,7,No
+POL-00100,1/16/2023,2023,January,Auto,North,Low,1453.14,1037.21,Approved,Adaeze Okonkwo,44,6,Yes
+POL-00101,6/28/2023,2023,June,Home,West,High,2562.74,0,No Claim,Adaeze Okonkwo,53,8,No
+POL-00102,11/25/2023,2023,November,Auto,East,Low,1578.77,1118.62,Approved,Ngozi Dike,41,12,Yes
+POL-00103,10/29/2024,2024,October,Health,Central,Medium,2289.56,0,No Claim,Emeka Nwachukwu,68,4,No
+POL-00104,5/7/2023,2023,May,Auto,South,Medium,1905.15,1857.99,Approved,Emeka Nwachukwu,37,2,Yes
+POL-00105,9/5/2023,2023,September,Health,Central,High,3230.42,0,No Claim,Adaeze Okonkwo,59,8,No
+POL-00106,9/26/2024,2024,September,Life,Central,Medium,1388.97,0,No Claim,Tunde Fashola,50,9,No
+POL-00107,12/19/2023,2023,December,Home,South,High,2796.99,3133.9,Pending,Emeka Nwachukwu,54,3,Yes
+POL-00108,6/20/2024,2024,June,Travel,West,High,1102.2,1301.76,Approved,Ngozi Dike,59,4,Yes
+POL-00109,6/5/2024,2024,June,Life,East,Low,1308.19,0,No Claim,Fatima Al-Hassan,57,8,No
+POL-00110,6/22/2023,2023,June,Life,East,High,1836.8,1874.13,Rejected,Chukwudi Eze,65,10,Yes
+POL-00111,5/9/2023,2023,May,Home,East,High,2578.86,0,No Claim,Ngozi Dike,32,4,No
+POL-00112,9/29/2024,2024,September,Life,North,High,1864.36,0,No Claim,Tunde Fashola,21,7,No
+POL-00113,5/11/2023,2023,May,Travel,Central,Medium,742.25,0,No Claim,Emeka Nwachukwu,57,10,No
+POL-00114,7/6/2023,2023,July,Travel,East,Low,724.56,0,No Claim,Fatima Al-Hassan,27,8,No
+POL-00115,4/18/2023,2023,April,Travel,West,Medium,844.29,0,No Claim,Amaka Obi,68,8,No
+POL-00116,1/4/2023,2023,January,Travel,North,Medium,759.08,648.98,Rejected,Yusuf Bello,68,4,Yes
+POL-00117,12/24/2024,2024,December,Life,Central,Low,1291.89,0,No Claim,Chukwudi Eze,40,4,No
+POL-00118,1/27/2024,2024,January,Home,East,High,2431.76,0,No Claim,Adaeze Okonkwo,26,7,No
+POL-00119,7/8/2023,2023,July,Travel,West,High,979.53,1153.91,Rejected,Fatima Al-Hassan,71,8,Yes
+POL-00120,5/28/2023,2023,May,Health,Central,Low,1998.95,0,No Claim,Emeka Nwachukwu,51,4,No
+POL-00121,7/27/2024,2024,July,Life,Central,Medium,1569.7,0,No Claim,Yusuf Bello,68,4,No
+POL-00122,5/26/2023,2023,May,Home,West,Medium,2152.88,0,No Claim,Ngozi Dike,43,2,No
+POL-00123,9/27/2024,2024,September,Travel,North,Low,682.7,0,No Claim,Tunde Fashola,49,11,No
+POL-00124,3/13/2024,2024,March,Travel,North,High,1130.69,0,No Claim,Chukwudi Eze,61,7,No
+POL-00125,5/6/2024,2024,May,Auto,South,Low,1452.94,0,No Claim,Emeka Nwachukwu,31,3,No
+POL-00126,10/26/2024,2024,October,Health,East,Medium,2494.47,0,No Claim,Yusuf Bello,57,11,No
+POL-00127,5/5/2024,2024,May,Auto,South,Medium,1946.19,0,No Claim,Amaka Obi,29,1,No
+POL-00128,11/19/2023,2023,November,Travel,East,Low,661.56,502.22,Pending,Ngozi Dike,64,12,Yes
+POL-00129,6/11/2023,2023,June,Auto,North,High,2350.74,0,No Claim,Adaeze Okonkwo,41,9,No
+POL-00130,10/24/2023,2023,October,Home,North,High,2585.76,2755.67,Approved,Adaeze Okonkwo,38,10,Yes
+POL-00131,5/5/2024,2024,May,Travel,Central,High,943.05,0,No Claim,Amaka Obi,26,8,No
+POL-00132,6/26/2024,2024,June,Health,South,Low,1970.73,0,No Claim,Tunde Fashola,28,8,No
+POL-00133,12/30/2024,2024,December,Travel,Central,Low,714.18,532.65,Rejected,Adaeze Okonkwo,61,3,Yes
+POL-00134,1/22/2023,2023,January,Life,East,Medium,1592.48,1625.97,Approved,Tunde Fashola,61,12,Yes
+POL-00135,2/23/2023,2023,February,Life,South,High,1879.24,1882.41,Approved,Fatima Al-Hassan,71,7,Yes
+POL-00136,1/16/2024,2024,January,Health,North,Medium,2456.12,2106.57,Approved,Fatima Al-Hassan,65,5,Yes
+POL-00137,9/21/2023,2023,September,Health,North,Low,1952.87,0,No Claim,Adaeze Okonkwo,60,7,No
+POL-00138,6/18/2024,2024,June,Auto,East,High,2528.81,0,No Claim,Emeka Nwachukwu,30,12,No
+POL-00139,5/20/2023,2023,May,Life,North,Medium,1615.13,1641.93,Approved,Ngozi Dike,32,6,Yes
+POL-00140,10/19/2024,2024,October,Travel,Central,Medium,858.04,833.34,Approved,Tunde Fashola,53,8,Yes
+POL-00141,6/22/2024,2024,June,Health,Central,High,3246.97,3776.96,Approved,Amaka Obi,28,1,Yes
+POL-00142,8/26/2024,2024,August,Auto,East,Medium,1938.45,1997.1,Approved,Ngozi Dike,71,10,Yes
+POL-00143,12/14/2023,2023,December,Travel,South,Low,708.93,0,No Claim,Chukwudi Eze,34,1,No
+POL-00144,8/21/2024,2024,August,Auto,North,Medium,1964.13,0,No Claim,Adaeze Okonkwo,66,6,No
+POL-00145,7/17/2023,2023,July,Travel,South,Medium,838.71,0,No Claim,Chukwudi Eze,63,4,No
+POL-00146,4/20/2023,2023,April,Life,North,Low,1166.68,0,No Claim,Emeka Nwachukwu,24,11,No
+POL-00147,2/12/2024,2024,February,Health,South,High,3320.69,0,No Claim,Emeka Nwachukwu,36,6,No
+POL-00148,3/28/2024,2024,March,Travel,West,Low,666.73,0,No Claim,Ngozi Dike,45,8,No
+POL-00149,9/25/2023,2023,September,Life,West,High,2040.14,0,No Claim,Chukwudi Eze,56,3,No
+POL-00150,1/17/2024,2024,January,Health,Central,High,3349.49,0,No Claim,Amaka Obi,49,9,No
+POL-00151,10/29/2023,2023,October,Life,East,Medium,1428.05,1298.32,Approved,Chukwudi Eze,70,8,Yes
+POL-00152,5/6/2023,2023,May,Home,South,Medium,2194.48,0,No Claim,Emeka Nwachukwu,35,1,No
+POL-00153,1/29/2023,2023,January,Travel,West,High,943.17,1001.15,Rejected,Chukwudi Eze,65,6,Yes
+POL-00154,8/18/2024,2024,August,Home,North,Low,1686.62,0,No Claim,Emeka Nwachukwu,34,9,No
+POL-00155,7/16/2023,2023,July,Auto,South,High,2439.48,2812.69,Approved,Chukwudi Eze,42,5,Yes
+POL-00156,4/28/2023,2023,April,Auto,South,High,2403.61,2494.61,Approved,Yusuf Bello,38,9,Yes
+POL-00157,3/30/2023,2023,March,Travel,West,High,1005.81,1173.1,Approved,Emeka Nwachukwu,48,8,Yes
+POL-00158,12/23/2023,2023,December,Auto,West,Low,1521.63,1250.62,Approved,Tunde Fashola,37,2,Yes
+POL-00159,5/4/2023,2023,May,Travel,South,Medium,747.09,0,No Claim,Ngozi Dike,55,7,No
+POL-00160,5/1/2023,2023,May,Auto,Central,Medium,1620.04,1514.85,Approved,Adaeze Okonkwo,63,7,Yes
+POL-00161,5/7/2023,2023,May,Travel,South,Medium,788.66,679.84,Pending,Emeka Nwachukwu,23,2,Yes
+POL-00162,2/19/2023,2023,February,Home,South,Low,1725.16,1446.33,Approved,Amaka Obi,38,10,Yes
+POL-00163,5/4/2023,2023,May,Travel,East,High,948.63,0,No Claim,Adaeze Okonkwo,29,6,No
+POL-00164,10/13/2024,2024,October,Travel,North,Medium,813.99,0,No Claim,Tunde Fashola,50,2,No
+POL-00165,4/25/2023,2023,April,Auto,West,Medium,1888.36,0,No Claim,Fatima Al-Hassan,71,8,No
+POL-00166,2/6/2024,2024,February,Health,East,Medium,2241.01,2255.12,Rejected,Adaeze Okonkwo,56,12,Yes
+POL-00167,4/28/2023,2023,April,Travel,Central,Medium,868.28,768.15,Approved,Adaeze Okonkwo,65,11,Yes
+POL-00168,1/20/2024,2024,January,Life,South,High,2113.98,0,No Claim,Chukwudi Eze,67,9,No
+POL-00169,1/15/2023,2023,January,Health,Central,Low,1959.59,1526.07,Approved,Amaka Obi,45,4,Yes
+POL-00170,4/28/2023,2023,April,Health,East,Medium,2408.63,0,No Claim,Amaka Obi,36,6,No
+POL-00171,2/16/2024,2024,February,Auto,North,Medium,1888.26,0,No Claim,Chukwudi Eze,59,7,No
+POL-00172,9/11/2024,2024,September,Travel,West,High,939.95,0,No Claim,Amaka Obi,71,5,No
+POL-00173,8/2/2023,2023,August,Auto,North,High,2122.05,2209.61,Approved,Fatima Al-Hassan,50,4,Yes
+POL-00174,2/26/2023,2023,February,Health,West,Low,2034.01,1599.45,Approved,Chukwudi Eze,30,3,Yes
+POL-00175,1/24/2023,2023,January,Life,West,High,1792.78,1800.54,Rejected,Ngozi Dike,71,4,Yes
+POL-00176,2/12/2024,2024,February,Health,North,Medium,2414.86,2414.04,Pending,Chukwudi Eze,25,7,Yes
+POL-00177,7/30/2023,2023,July,Travel,East,Medium,737.94,0,No Claim,Tunde Fashola,42,6,No
+POL-00178,1/24/2023,2023,January,Home,West,Medium,2091.78,1953.39,Rejected,Chukwudi Eze,25,3,Yes
+POL-00179,3/17/2023,2023,March,Auto,Central,Low,1591.76,0,No Claim,Yusuf Bello,69,11,No
+POL-00180,12/19/2023,2023,December,Auto,East,Low,1535.37,1087.48,Approved,Fatima Al-Hassan,48,11,Yes
+POL-00181,4/26/2024,2024,April,Travel,South,Medium,842.4,845.25,Pending,Ngozi Dike,57,12,Yes
+POL-00182,8/23/2024,2024,August,Life,North,High,2077.82,2371.42,Rejected,Amaka Obi,50,4,Yes
+POL-00183,9/29/2023,2023,September,Home,East,Low,1802.89,0,No Claim,Fatima Al-Hassan,60,7,No
+POL-00184,2/5/2024,2024,February,Health,South,Medium,2190.61,0,No Claim,Tunde Fashola,49,3,No
+POL-00185,7/5/2024,2024,July,Life,East,Medium,1566.4,1565.37,Pending,Fatima Al-Hassan,36,7,Yes
+POL-00186,4/24/2023,2023,April,Life,North,Medium,1369.99,0,No Claim,Ngozi Dike,30,5,No
+POL-00187,10/1/2024,2024,October,Life,West,Low,1295.69,0,No Claim,Tunde Fashola,40,4,No
+POL-00188,2/9/2024,2024,February,Travel,North,Low,728.22,0,No Claim,Adaeze Okonkwo,28,4,No
+POL-00189,2/25/2023,2023,February,Home,North,High,2646.21,0,No Claim,Fatima Al-Hassan,62,9,No
+POL-00190,4/6/2023,2023,April,Auto,North,Medium,1917.7,0,No Claim,Yusuf Bello,66,4,No
+POL-00191,10/30/2023,2023,October,Health,Central,Low,2019.84,0,No Claim,Ngozi Dike,67,1,No
+POL-00192,7/19/2023,2023,July,Travel,North,High,953.27,0,No Claim,Fatima Al-Hassan,23,11,No
+POL-00193,9/8/2023,2023,September,Auto,West,Low,1481.76,1179.45,Approved,Emeka Nwachukwu,72,8,Yes
+POL-00194,8/31/2023,2023,August,Health,East,Low,2058.71,1655.38,Pending,Fatima Al-Hassan,51,10,Yes
+POL-00195,4/27/2024,2024,April,Travel,North,High,1054.13,1095.58,Approved,Emeka Nwachukwu,66,12,Yes
+POL-00196,7/12/2023,2023,July,Auto,North,High,2148.35,0,No Claim,Yusuf Bello,32,12,No
+POL-00197,6/19/2024,2024,June,Life,Central,Medium,1546.5,0,No Claim,Ngozi Dike,21,3,No
+POL-00198,8/15/2023,2023,August,Auto,South,High,2215.91,0,No Claim,Yusuf Bello,59,9,No
+POL-00199,4/14/2023,2023,April,Health,West,Medium,2402.4,2166.41,Approved,Ngozi Dike,64,5,Yes
+POL-00200,8/30/2024,2024,August,Health,South,Medium,2183.21,2048.24,Approved,Amaka Obi,47,9,Yes
+POL-00201,8/27/2023,2023,August,Home,Central,Medium,2156.11,0,No Claim,Yusuf Bello,37,12,No
+POL-00202,1/1/2024,2024,January,Health,South,Low,2059.48,0,No Claim,Amaka Obi,65,3,No
+POL-00203,4/6/2024,2024,April,Auto,South,High,2244.94,0,No Claim,Tunde Fashola,47,10,No
+POL-00204,2/20/2024,2024,February,Travel,West,High,960.73,0,No Claim,Tunde Fashola,38,2,No
+POL-00205,8/30/2024,2024,August,Travel,South,Medium,869.41,911.61,Approved,Ngozi Dike,57,6,Yes
+POL-00206,11/24/2023,2023,November,Home,Central,High,2658.24,2826.71,Approved,Fatima Al-Hassan,48,6,Yes
+POL-00207,8/19/2023,2023,August,Auto,East,Medium,1626.72,1502.88,Approved,Chukwudi Eze,32,9,Yes
+POL-00208,7/6/2023,2023,July,Auto,West,Medium,1685.54,0,No Claim,Emeka Nwachukwu,52,2,No
+POL-00209,6/1/2023,2023,June,Home,Central,Medium,2082.45,0,No Claim,Ngozi Dike,71,10,No
+POL-00210,3/3/2024,2024,March,Home,East,Medium,1840.7,0,No Claim,Chukwudi Eze,54,10,No
+POL-00211,4/26/2023,2023,April,Health,Central,High,3028.37,0,No Claim,Chukwudi Eze,51,11,No
+POL-00212,12/26/2024,2024,December,Health,East,Low,2026.67,1799.01,Approved,Tunde Fashola,61,11,Yes
+POL-00213,6/14/2023,2023,June,Home,North,Low,1668.3,0,No Claim,Tunde Fashola,71,5,No
+POL-00214,10/11/2024,2024,October,Auto,Central,Low,1405.2,1016.33,Pending,Tunde Fashola,40,12,Yes
+POL-00215,9/26/2024,2024,September,Life,North,Medium,1448.43,0,No Claim,Ngozi Dike,62,8,No
+POL-00216,10/30/2024,2024,October,Health,Central,Low,2067.34,0,No Claim,Ngozi Dike,26,11,No
+POL-00217,5/14/2024,2024,May,Travel,North,High,985.27,1094.18,Approved,Fatima Al-Hassan,47,1,Yes
+POL-00218,5/20/2024,2024,May,Health,North,High,2837.44,3316.83,Approved,Chukwudi Eze,59,8,Yes
+POL-00219,10/29/2024,2024,October,Auto,North,Low,1396.43,0,No Claim,Emeka Nwachukwu,60,9,No
+POL-00220,10/15/2023,2023,October,Life,West,Medium,1467.18,1377.01,Approved,Yusuf Bello,56,5,Yes
+POL-00221,12/3/2024,2024,December,Home,Central,Low,1742.83,0,No Claim,Tunde Fashola,59,3,No
+POL-00222,7/28/2023,2023,July,Auto,Central,High,2564.32,2857.86,Pending,Emeka Nwachukwu,43,8,Yes
+POL-00223,4/30/2023,2023,April,Health,North,Low,2170.4,1782.95,Rejected,Emeka Nwachukwu,55,5,Yes
+POL-00224,1/2/2024,2024,January,Travel,Central,Low,702.78,548.03,Rejected,Tunde Fashola,64,3,Yes
+POL-00225,1/21/2023,2023,January,Home,North,High,2491.54,0,No Claim,Emeka Nwachukwu,71,2,No
+POL-00226,11/12/2024,2024,November,Health,North,High,3245.14,3475.32,Approved,Emeka Nwachukwu,53,6,Yes
+POL-00227,11/22/2024,2024,November,Life,East,High,2063.1,2357.27,Approved,Fatima Al-Hassan,71,11,Yes
+POL-00228,2/21/2023,2023,February,Health,West,Low,2163.18,1872.39,Rejected,Adaeze Okonkwo,38,2,Yes
+POL-00229,3/22/2024,2024,March,Health,North,Low,2067.03,0,No Claim,Fatima Al-Hassan,49,1,No
+POL-00230,3/15/2023,2023,March,Auto,East,High,2566.46,0,No Claim,Adaeze Okonkwo,60,11,No
+POL-00231,2/17/2024,2024,February,Health,East,Low,1874.32,1448.75,Pending,Adaeze Okonkwo,51,7,Yes
+POL-00232,8/30/2023,2023,August,Life,South,High,1824.48,0,No Claim,Tunde Fashola,65,11,No
+POL-00233,12/3/2024,2024,December,Auto,North,Medium,1843.31,1591.71,Approved,Fatima Al-Hassan,32,11,Yes
+POL-00234,1/7/2024,2024,January,Travel,South,Medium,824.9,793.34,Rejected,Emeka Nwachukwu,21,1,Yes
+POL-00235,3/18/2023,2023,March,Travel,South,Medium,846.47,0,No Claim,Tunde Fashola,25,5,No
+POL-00236,10/1/2024,2024,October,Life,South,Low,1309.46,0,No Claim,Fatima Al-Hassan,70,8,No
+POL-00237,8/16/2024,2024,August,Health,West,Low,1932.31,1454.68,Pending,Tunde Fashola,37,11,Yes
+POL-00238,11/25/2024,2024,November,Home,Central,Medium,2162.45,0,No Claim,Fatima Al-Hassan,49,3,No
+POL-00239,5/12/2024,2024,May,Travel,South,Low,671.98,499.16,Approved,Yusuf Bello,36,11,Yes
+POL-00240,1/9/2024,2024,January,Travel,Central,Low,671.37,0,No Claim,Chukwudi Eze,21,1,No
+POL-00241,9/20/2024,2024,September,Health,East,High,3421.54,0,No Claim,Emeka Nwachukwu,31,11,No
+POL-00242,1/24/2024,2024,January,Travel,West,Low,729.22,0,No Claim,Emeka Nwachukwu,27,9,No
+POL-00243,3/27/2023,2023,March,Travel,East,Medium,814.8,0,No Claim,Emeka Nwachukwu,53,11,No
+POL-00244,1/24/2023,2023,January,Life,Central,High,1877.74,0,No Claim,Tunde Fashola,69,5,No
+POL-00245,10/18/2023,2023,October,Auto,West,Low,1415.81,0,No Claim,Chukwudi Eze,72,10,No
+POL-00246,8/6/2024,2024,August,Life,North,Low,1366.71,0,No Claim,Adaeze Okonkwo,21,1,No
+POL-00247,7/11/2024,2024,July,Travel,West,Low,699.98,629.14,Pending,Adaeze Okonkwo,21,1,Yes
+POL-00248,2/19/2024,2024,February,Life,South,Low,1350.87,1032.49,Pending,Emeka Nwachukwu,66,11,Yes
+POL-00249,12/13/2024,2024,December,Travel,East,Low,721.13,0,No Claim,Chukwudi Eze,31,8,No
+POL-00250,6/15/2024,2024,June,Health,South,High,3393.29,0,No Claim,Yusuf Bello,51,6,No
+POL-00251,6/23/2024,2024,June,Auto,West,Low,1498.62,1256.48,Rejected,Tunde Fashola,35,11,Yes
+POL-00252,2/17/2024,2024,February,Life,North,High,2093.18,2159.28,Approved,Emeka Nwachukwu,42,7,Yes
+POL-00253,1/22/2024,2024,January,Travel,East,High,1011.17,0,No Claim,Ngozi Dike,71,9,No
+POL-00254,11/21/2023,2023,November,Life,North,Medium,1597.49,1412.72,Rejected,Tunde Fashola,45,5,Yes
+POL-00255,8/26/2024,2024,August,Life,North,High,1987.61,2108.12,Approved,Amaka Obi,35,11,Yes
+POL-00256,1/13/2024,2024,January,Auto,North,Low,1445.05,1126.41,Approved,Chukwudi Eze,38,6,Yes
+POL-00257,5/10/2023,2023,May,Travel,West,Medium,744.72,0,No Claim,Chukwudi Eze,21,10,No
+POL-00258,2/22/2024,2024,February,Health,South,High,3380.39,3766.95,Rejected,Emeka Nwachukwu,48,10,Yes
+POL-00259,2/23/2023,2023,February,Auto,North,High,2371.72,0,No Claim,Yusuf Bello,33,12,No
+POL-00260,12/12/2024,2024,December,Home,West,Low,1642.79,1436.32,Approved,Chukwudi Eze,48,3,Yes
+POL-00261,9/5/2024,2024,September,Home,East,Medium,2085.91,2001.04,Approved,Emeka Nwachukwu,71,7,Yes
+POL-00262,12/6/2024,2024,December,Home,Central,Medium,2019.03,0,No Claim,Fatima Al-Hassan,68,2,No
+POL-00263,7/23/2023,2023,July,Travel,Central,High,985.3,1077.53,Approved,Tunde Fashola,34,6,Yes
+POL-00264,2/16/2023,2023,February,Home,Central,Low,1728.44,1324.85,Approved,Tunde Fashola,39,4,Yes
+POL-00265,6/26/2023,2023,June,Auto,South,Low,1448.99,1189.37,Rejected,Emeka Nwachukwu,25,10,Yes
+POL-00266,6/8/2024,2024,June,Health,Central,Medium,2465.05,2559.72,Approved,Yusuf Bello,62,5,Yes
+POL-00267,1/10/2023,2023,January,Travel,South,Medium,722.98,753.37,Rejected,Ngozi Dike,39,3,Yes
+POL-00268,3/31/2024,2024,March,Life,North,High,1904.87,2156.06,Pending,Adaeze Okonkwo,23,4,Yes
+POL-00269,10/25/2023,2023,October,Life,South,Low,1367.6,993.51,Approved,Ngozi Dike,42,3,Yes
+POL-00270,6/22/2023,2023,June,Travel,Central,Medium,761.64,0,No Claim,Amaka Obi,34,10,No
+POL-00271,12/29/2023,2023,December,Travel,South,High,1015.9,1147.56,Approved,Amaka Obi,64,2,Yes
+POL-00272,10/20/2024,2024,October,Travel,East,Medium,727.26,703.77,Approved,Emeka Nwachukwu,23,12,Yes
+POL-00273,2/25/2024,2024,February,Travel,West,Low,681.45,586.89,Rejected,Yusuf Bello,49,9,Yes
+POL-00274,1/12/2024,2024,January,Life,West,Low,1176.14,0,No Claim,Tunde Fashola,23,8,No
+POL-00275,4/6/2024,2024,April,Health,East,High,3236.79,3605.51,Approved,Yusuf Bello,44,8,Yes
+POL-00276,1/4/2024,2024,January,Home,South,Medium,2099.33,2185.7,Rejected,Amaka Obi,35,9,Yes
+POL-00277,5/22/2024,2024,May,Auto,South,High,2308.43,2610.85,Rejected,Tunde Fashola,35,12,Yes
+POL-00278,7/1/2024,2024,July,Home,North,Low,1542.02,1275.55,Rejected,Amaka Obi,50,6,Yes
+POL-00279,9/21/2023,2023,September,Home,North,Medium,1978.62,0,No Claim,Adaeze Okonkwo,52,1,No
+POL-00280,12/6/2024,2024,December,Health,Central,Medium,2536.02,2183.47,Approved,Adaeze Okonkwo,57,5,Yes
+POL-00281,6/1/2023,2023,June,Auto,East,High,2572.99,2878.02,Approved,Chukwudi Eze,62,2,Yes
+POL-00282,3/8/2024,2024,March,Travel,North,Low,714.08,599.35,Approved,Emeka Nwachukwu,25,8,Yes
+POL-00283,6/17/2024,2024,June,Home,North,Low,1623.59,0,No Claim,Adaeze Okonkwo,37,6,No
+POL-00284,8/24/2024,2024,August,Auto,Central,High,2259.33,2471.95,Approved,Adaeze Okonkwo,39,10,Yes
+POL-00285,9/24/2023,2023,September,Auto,South,High,2355.34,2565.07,Approved,Ngozi Dike,32,12,Yes
+POL-00286,6/12/2023,2023,June,Home,South,High,2768.59,2914.6,Rejected,Yusuf Bello,62,10,Yes
+POL-00287,11/18/2024,2024,November,Home,East,High,2607.25,0,No Claim,Adaeze Okonkwo,31,12,No
+POL-00288,2/27/2024,2024,February,Health,West,High,3187.46,3689.85,Approved,Chukwudi Eze,63,12,Yes
+POL-00289,6/16/2024,2024,June,Auto,South,Medium,1829.52,0,No Claim,Emeka Nwachukwu,43,7,No
+POL-00290,5/31/2023,2023,May,Health,South,Low,1891.77,0,No Claim,Yusuf Bello,38,5,No
+POL-00291,6/30/2023,2023,June,Travel,West,High,1116.14,0,No Claim,Ngozi Dike,67,10,No
+POL-00292,8/6/2023,2023,August,Home,West,Medium,2039.62,1891.7,Approved,Emeka Nwachukwu,66,12,Yes
+POL-00293,1/18/2024,2024,January,Life,East,Medium,1455.46,1311.73,Approved,Emeka Nwachukwu,57,8,Yes
+POL-00294,8/25/2023,2023,August,Life,East,High,1889.36,0,No Claim,Yusuf Bello,52,12,No
+POL-00295,8/17/2023,2023,August,Life,Central,Medium,1546.79,1458.87,Approved,Ngozi Dike,43,10,Yes
+POL-00296,3/29/2024,2024,March,Health,West,Medium,2246.5,2295.74,Approved,Ngozi Dike,48,6,Yes
+POL-00297,2/22/2023,2023,February,Travel,West,High,1012.62,0,No Claim,Fatima Al-Hassan,45,3,No
+POL-00298,5/20/2023,2023,May,Home,South,High,2612.48,2634.21,Approved,Adaeze Okonkwo,54,11,Yes
+POL-00299,6/12/2024,2024,June,Home,West,Medium,2160.13,0,No Claim,Tunde Fashola,61,8,No
+POL-00300,9/16/2024,2024,September,Home,North,Medium,2075.49,1984.26,Approved,Adaeze Okonkwo,50,1,Yes
+POL-00301,1/24/2024,2024,January,Life,North,Low,1212.12,1028.38,Approved,Adaeze Okonkwo,55,10,Yes
+POL-00302,9/3/2024,2024,September,Auto,West,Medium,1943.49,0,No Claim,Emeka Nwachukwu,35,9,No
+POL-00303,10/17/2024,2024,October,Life,East,Low,1192.98,0,No Claim,Ngozi Dike,30,12,No
+POL-00304,11/15/2024,2024,November,Auto,South,High,2302.38,0,No Claim,Yusuf Bello,40,5,No
+POL-00305,2/22/2023,2023,February,Travel,North,High,1017.26,0,No Claim,Fatima Al-Hassan,68,2,No
+POL-00306,2/15/2023,2023,February,Health,Central,High,3143.15,0,No Claim,Chukwudi Eze,30,4,No
+POL-00307,5/8/2024,2024,May,Life,North,High,1897.19,2206.44,Approved,Yusuf Bello,36,4,Yes
+POL-00308,3/3/2023,2023,March,Life,East,Low,1354.7,0,No Claim,Yusuf Bello,36,8,No
+POL-00309,4/22/2024,2024,April,Life,East,Medium,1614.42,1644.85,Approved,Chukwudi Eze,69,8,Yes
+POL-00310,4/8/2024,2024,April,Home,West,Low,1755.06,0,No Claim,Tunde Fashola,67,3,No
+POL-00311,7/15/2024,2024,July,Life,West,Low,1298.2,0,No Claim,Adaeze Okonkwo,58,10,No
+POL-00312,6/28/2024,2024,June,Home,East,Medium,2040.57,0,No Claim,Fatima Al-Hassan,51,10,No
+POL-00313,4/3/2024,2024,April,Health,East,Low,2054.94,1736.83,Approved,Fatima Al-Hassan,42,5,Yes
+POL-00314,9/26/2023,2023,September,Health,North,High,3199.77,0,No Claim,Fatima Al-Hassan,56,6,No
+POL-00315,12/25/2024,2024,December,Life,Central,Low,1367.79,1212.17,Rejected,Amaka Obi,22,6,Yes
+POL-00316,10/2/2024,2024,October,Health,East,Low,2097.98,0,No Claim,Chukwudi Eze,59,8,No
+POL-00317,6/23/2023,2023,June,Home,North,Medium,2159.8,1871.16,Approved,Amaka Obi,21,1,Yes
+POL-00318,9/17/2024,2024,September,Auto,East,Medium,1707.78,1613.41,Approved,Adaeze Okonkwo,53,12,Yes
+POL-00319,3/17/2023,2023,March,Health,West,High,3384.15,0,No Claim,Yusuf Bello,25,6,No
+POL-00320,8/4/2023,2023,August,Life,East,High,1888.49,2222.04,Rejected,Chukwudi Eze,61,3,Yes
+POL-00321,5/10/2023,2023,May,Auto,East,High,2352.3,2483.93,Approved,Yusuf Bello,23,7,Yes
+POL-00322,11/25/2024,2024,November,Life,South,Low,1267.65,0,No Claim,Ngozi Dike,71,1,No
+POL-00323,10/8/2024,2024,October,Home,South,Medium,1960.59,0,No Claim,Ngozi Dike,57,2,No
+POL-00324,7/6/2024,2024,July,Auto,Central,High,2277.24,2642.3,Approved,Ngozi Dike,50,5,Yes
+POL-00325,5/4/2024,2024,May,Health,West,High,2910.18,0,No Claim,Emeka Nwachukwu,63,10,No
+POL-00326,11/4/2023,2023,November,Auto,North,High,2573.42,0,No Claim,Fatima Al-Hassan,46,12,No
+POL-00327,6/28/2024,2024,June,Home,South,Low,1653.07,0,No Claim,Adaeze Okonkwo,22,12,No
+POL-00328,5/3/2023,2023,May,Health,South,Medium,2508.05,0,No Claim,Amaka Obi,42,6,No
+POL-00329,8/16/2024,2024,August,Life,West,Low,1172.98,857.43,Approved,Tunde Fashola,46,9,Yes
+POL-00330,1/14/2024,2024,January,Health,West,Low,2014.75,1432.76,Approved,Ngozi Dike,45,2,Yes
+POL-00331,6/19/2023,2023,June,Health,North,Low,2113.8,1879.67,Rejected,Fatima Al-Hassan,65,4,Yes
+POL-00332,12/19/2024,2024,December,Home,North,High,2682.84,0,No Claim,Ngozi Dike,44,9,No
+POL-00333,8/12/2023,2023,August,Health,East,Medium,2481.27,0,No Claim,Fatima Al-Hassan,56,11,No
+POL-00334,11/1/2023,2023,November,Life,East,Medium,1398.04,1368.14,Pending,Tunde Fashola,32,10,Yes
+POL-00335,5/2/2024,2024,May,Health,North,Medium,2257.59,0,No Claim,Fatima Al-Hassan,47,12,No
+POL-00336,2/12/2023,2023,February,Health,North,Medium,2215.27,0,No Claim,Ngozi Dike,62,10,No
+POL-00337,5/10/2023,2023,May,Home,West,Medium,2192.1,1956.99,Approved,Fatima Al-Hassan,35,10,Yes
+POL-00338,5/6/2024,2024,May,Travel,West,High,1066.87,1121.26,Pending,Ngozi Dike,47,12,Yes
+POL-00339,6/30/2023,2023,June,Life,East,Low,1222.11,969.57,Approved,Emeka Nwachukwu,64,4,Yes
+POL-00340,1/10/2023,2023,January,Home,Central,Medium,1862.63,0,No Claim,Amaka Obi,36,1,No
+POL-00341,11/24/2024,2024,November,Life,North,Low,1229.01,946.22,Pending,Tunde Fashola,41,6,Yes
+POL-00342,3/28/2024,2024,March,Life,Central,Medium,1617.27,1624.13,Rejected,Emeka Nwachukwu,65,10,Yes
+POL-00343,12/1/2023,2023,December,Home,West,Low,1595.28,0,No Claim,Tunde Fashola,52,9,No
+POL-00344,10/3/2023,2023,October,Life,Central,Medium,1497.07,0,No Claim,Ngozi Dike,63,6,No
+POL-00345,11/3/2024,2024,November,Health,South,Medium,2259.15,0,No Claim,Chukwudi Eze,45,5,No
+POL-00346,5/10/2023,2023,May,Health,Central,High,3060.49,3474.71,Approved,Ngozi Dike,70,10,Yes
+POL-00347,4/7/2024,2024,April,Auto,Central,Low,1377.57,1004.64,Pending,Chukwudi Eze,25,6,Yes
+POL-00348,9/9/2024,2024,September,Home,Central,Medium,1876.54,1659.64,Approved,Emeka Nwachukwu,48,8,Yes
+POL-00349,7/26/2024,2024,July,Travel,North,Medium,814.18,0,No Claim,Amaka Obi,62,12,No
+POL-00350,11/11/2024,2024,November,Home,South,Medium,1909.29,0,No Claim,Fatima Al-Hassan,37,6,No
+POL-00351,8/28/2023,2023,August,Travel,Central,Medium,826.15,867.16,Approved,Amaka Obi,52,4,Yes
+POL-00352,9/30/2024,2024,September,Travel,South,Low,733.43,0,No Claim,Yusuf Bello,69,2,No
+POL-00353,3/14/2024,2024,March,Life,Central,Low,1150.36,900.38,Approved,Ngozi Dike,33,3,Yes
+POL-00354,10/18/2023,2023,October,Health,East,High,3035.57,0,No Claim,Chukwudi Eze,57,12,No
+POL-00355,7/27/2023,2023,July,Life,East,Medium,1513.54,1402.2,Approved,Amaka Obi,62,12,Yes
+POL-00356,12/7/2024,2024,December,Life,South,Low,1292.8,0,No Claim,Amaka Obi,42,4,No
+POL-00357,4/1/2023,2023,April,Life,East,Medium,1497.26,1423.86,Pending,Chukwudi Eze,49,3,Yes
+POL-00358,2/21/2023,2023,February,Life,South,High,1979.79,2325.98,Approved,Ngozi Dike,72,2,Yes
+POL-00359,10/20/2024,2024,October,Travel,Central,Medium,845.47,0,No Claim,Ngozi Dike,23,8,No
+POL-00360,4/9/2024,2024,April,Travel,West,High,1079.75,0,No Claim,Adaeze Okonkwo,50,2,No
+POL-00361,9/22/2023,2023,September,Health,South,Low,1971.66,0,No Claim,Emeka Nwachukwu,21,6,No
+POL-00362,7/13/2023,2023,July,Health,Central,Medium,2493.82,2611.62,Pending,Fatima Al-Hassan,41,3,Yes
+POL-00363,7/4/2024,2024,July,Life,East,Low,1226.91,0,No Claim,Emeka Nwachukwu,32,1,No
+POL-00364,4/23/2023,2023,April,Health,West,Low,1877.97,0,No Claim,Ngozi Dike,42,2,No
+POL-00365,1/5/2024,2024,January,Life,East,Low,1188.67,0,No Claim,Chukwudi Eze,46,5,No
+POL-00366,2/22/2023,2023,February,Auto,South,Low,1457.43,1059.99,Pending,Fatima Al-Hassan,42,4,Yes
+POL-00367,6/19/2024,2024,June,Life,North,High,2139.54,0,No Claim,Fatima Al-Hassan,72,11,No
+POL-00368,6/8/2024,2024,June,Travel,West,Medium,792.13,786.98,Rejected,Chukwudi Eze,21,7,Yes
+POL-00369,7/20/2024,2024,July,Life,West,Medium,1558.88,1415.18,Pending,Adaeze Okonkwo,42,1,Yes
+POL-00370,7/21/2023,2023,July,Life,East,Medium,1507.37,0,No Claim,Chukwudi Eze,55,3,No
+POL-00371,9/9/2023,2023,September,Auto,East,High,2189.55,0,No Claim,Adaeze Okonkwo,56,11,No
+POL-00372,2/14/2024,2024,February,Home,Central,Medium,2036.07,0,No Claim,Fatima Al-Hassan,31,3,No
+POL-00373,9/13/2024,2024,September,Life,East,High,2075.85,2287.2,Rejected,Chukwudi Eze,70,11,Yes
+POL-00374,11/16/2023,2023,November,Auto,West,High,2131.88,0,No Claim,Tunde Fashola,66,6,No
+POL-00375,9/17/2024,2024,September,Health,North,Medium,2425.12,2103.28,Rejected,Tunde Fashola,72,11,Yes
+POL-00376,3/4/2024,2024,March,Health,South,Low,2161.98,1559.82,Approved,Fatima Al-Hassan,45,2,Yes
+POL-00377,2/29/2024,2024,February,Travel,South,Low,713.99,0,No Claim,Emeka Nwachukwu,49,3,No
+POL-00378,12/28/2023,2023,December,Life,Central,High,2140.76,0,No Claim,Fatima Al-Hassan,66,6,No
+POL-00379,8/1/2024,2024,August,Home,East,High,2858.6,3362.46,Approved,Amaka Obi,43,12,Yes
+POL-00380,10/4/2023,2023,October,Travel,South,Medium,760.35,663.19,Approved,Chukwudi Eze,41,6,Yes
+POL-00381,7/18/2024,2024,July,Home,North,High,2355.85,0,No Claim,Chukwudi Eze,39,6,No
+POL-00382,11/1/2024,2024,November,Health,North,Medium,2376.11,0,No Claim,Ngozi Dike,42,7,No
+POL-00383,6/27/2024,2024,June,Home,East,High,2720.08,3177.76,Approved,Emeka Nwachukwu,33,3,Yes
+POL-00384,10/23/2023,2023,October,Home,West,Low,1569.41,1250.12,Approved,Amaka Obi,43,9,Yes
+POL-00385,7/16/2024,2024,July,Home,Central,Low,1847.59,0,No Claim,Adaeze Okonkwo,44,5,No
+POL-00386,2/2/2023,2023,February,Travel,South,High,936.44,1043.32,Rejected,Yusuf Bello,45,6,Yes
+POL-00387,12/18/2023,2023,December,Health,West,Low,1854.67,0,No Claim,Tunde Fashola,65,3,No
+POL-00388,3/28/2023,2023,March,Auto,East,Medium,1746.53,0,No Claim,Amaka Obi,58,4,No
+POL-00389,6/16/2023,2023,June,Auto,South,Low,1424.89,0,No Claim,Yusuf Bello,41,3,No
+POL-00390,5/27/2023,2023,May,Home,North,High,2516.3,0,No Claim,Chukwudi Eze,67,10,No
+POL-00391,10/6/2023,2023,October,Auto,East,Low,1442.49,0,No Claim,Adaeze Okonkwo,48,3,No
+POL-00392,1/14/2023,2023,January,Auto,East,Low,1606.44,0,No Claim,Fatima Al-Hassan,64,5,No
+POL-00393,8/13/2023,2023,August,Life,South,Low,1302.21,1065.34,Approved,Amaka Obi,34,12,Yes
+POL-00394,10/25/2024,2024,October,Travel,North,Low,657.98,0,No Claim,Emeka Nwachukwu,50,5,No
+POL-00395,4/17/2023,2023,April,Auto,West,High,2294.78,2452.05,Approved,Amaka Obi,29,3,Yes
+POL-00396,10/15/2023,2023,October,Auto,Central,Medium,1837.14,0,No Claim,Emeka Nwachukwu,44,4,No
+POL-00397,11/27/2023,2023,November,Health,East,Low,1902.41,1704.19,Approved,Adaeze Okonkwo,26,8,Yes
+POL-00398,7/6/2024,2024,July,Health,Central,Medium,2256.52,2094.64,Approved,Amaka Obi,32,10,Yes
+POL-00399,1/3/2023,2023,January,Life,Central,Low,1226.78,0,No Claim,Adaeze Okonkwo,56,5,No
+POL-00400,5/15/2023,2023,May,Travel,Central,High,1095.36,0,No Claim,Emeka Nwachukwu,56,10,No
+POL-00401,8/7/2023,2023,August,Life,North,Medium,1468.12,0,No Claim,Fatima Al-Hassan,58,9,No
+POL-00402,9/22/2024,2024,September,Auto,Central,High,2394.13,2554.88,Approved,Yusuf Bello,45,6,Yes
+POL-00403,3/16/2023,2023,March,Home,East,Medium,2016.27,0,No Claim,Chukwudi Eze,44,11,No
+POL-00404,11/11/2024,2024,November,Travel,South,Low,614.23,0,No Claim,Chukwudi Eze,38,12,No
+POL-00405,1/4/2024,2024,January,Health,North,Medium,2273.41,2042.04,Rejected,Emeka Nwachukwu,55,5,Yes
+POL-00406,3/30/2024,2024,March,Home,Central,Low,1622.95,1194.27,Approved,Ngozi Dike,32,3,Yes
+POL-00407,5/9/2024,2024,May,Home,South,Low,1600.33,1333.78,Approved,Emeka Nwachukwu,49,3,Yes
+POL-00408,4/7/2023,2023,April,Life,North,Low,1205.82,913.18,Approved,Chukwudi Eze,62,6,Yes
+POL-00409,8/21/2023,2023,August,Auto,Central,Medium,1647.22,0,No Claim,Ngozi Dike,28,6,No
+POL-00410,3/19/2023,2023,March,Life,Central,High,1819.6,0,No Claim,Amaka Obi,27,4,No
+POL-00411,10/2/2024,2024,October,Life,Central,Low,1399.78,0,No Claim,Chukwudi Eze,42,7,No
+POL-00412,3/4/2024,2024,March,Home,East,Low,1530.46,0,No Claim,Amaka Obi,50,11,No
+POL-00413,4/14/2023,2023,April,Home,East,Low,1836.21,0,No Claim,Yusuf Bello,36,6,No
+POL-00414,3/8/2024,2024,March,Auto,East,High,2536.23,0,No Claim,Yusuf Bello,33,5,No
+POL-00415,1/31/2023,2023,January,Home,South,Medium,2114.38,1945.91,Pending,Yusuf Bello,31,8,Yes
+POL-00416,1/17/2024,2024,January,Travel,West,Low,614.82,543.51,Rejected,Yusuf Bello,59,5,Yes
+POL-00417,7/13/2024,2024,July,Travel,Central,High,1000.88,0,No Claim,Chukwudi Eze,27,11,No
+POL-00418,4/8/2024,2024,April,Life,Central,Medium,1507.85,0,No Claim,Emeka Nwachukwu,39,6,No
+POL-00419,2/14/2024,2024,February,Travel,North,Medium,737.31,672.95,Approved,Yusuf Bello,24,11,Yes
+POL-00420,7/26/2024,2024,July,Auto,South,Medium,1906.37,0,No Claim,Yusuf Bello,33,2,No
+POL-00421,12/16/2024,2024,December,Home,West,Low,1733.4,0,No Claim,Fatima Al-Hassan,50,5,No
+POL-00422,8/31/2023,2023,August,Travel,East,Low,657.21,551.58,Approved,Fatima Al-Hassan,61,11,Yes
+POL-00423,5/5/2023,2023,May,Life,East,Low,1234.28,0,No Claim,Fatima Al-Hassan,61,6,No
+POL-00424,11/7/2024,2024,November,Travel,North,Low,624.92,0,No Claim,Ngozi Dike,32,9,No
+POL-00425,10/20/2024,2024,October,Life,West,Medium,1445.94,1365.28,Rejected,Tunde Fashola,72,9,Yes
+POL-00426,3/19/2024,2024,March,Auto,West,High,2281.13,2705.85,Rejected,Ngozi Dike,31,5,Yes
+POL-00427,11/6/2023,2023,November,Auto,South,Low,1527.7,1158.22,Pending,Fatima Al-Hassan,37,7,Yes
+POL-00428,12/21/2024,2024,December,Life,North,High,1853.01,2120.85,Rejected,Tunde Fashola,35,5,Yes
+POL-00429,9/27/2023,2023,September,Life,North,High,2071.33,2355.66,Approved,Emeka Nwachukwu,45,11,Yes
+POL-00430,9/19/2023,2023,September,Life,South,Medium,1636.64,0,No Claim,Chukwudi Eze,21,7,No
+POL-00431,10/8/2024,2024,October,Home,South,Medium,1966.01,0,No Claim,Amaka Obi,30,6,No
+POL-00432,5/31/2023,2023,May,Life,Central,Low,1205.39,1042.78,Approved,Yusuf Bello,23,12,Yes
+POL-00433,10/6/2023,2023,October,Life,West,Low,1274.02,0,No Claim,Fatima Al-Hassan,67,9,No
+POL-00434,2/10/2023,2023,February,Life,West,High,1936.48,0,No Claim,Yusuf Bello,59,1,No
+POL-00435,10/16/2024,2024,October,Health,North,Medium,2545.23,0,No Claim,Tunde Fashola,21,9,No
+POL-00436,10/1/2024,2024,October,Home,North,High,2605.48,2943.36,Pending,Yusuf Bello,29,7,Yes
+POL-00437,6/17/2024,2024,June,Health,Central,High,3223.24,3319.74,Rejected,Emeka Nwachukwu,30,12,Yes
+POL-00438,7/10/2023,2023,July,Life,Central,Low,1232.28,1107.28,Pending,Chukwudi Eze,33,10,Yes
+POL-00439,5/28/2023,2023,May,Life,West,Low,1230.07,909.46,Approved,Emeka Nwachukwu,28,9,Yes
+POL-00440,7/12/2023,2023,July,Health,Central,Low,1936.18,1738.47,Approved,Amaka Obi,51,11,Yes
+POL-00441,1/8/2024,2024,January,Home,Central,Medium,2013.35,0,No Claim,Ngozi Dike,69,12,No
+POL-00442,10/31/2023,2023,October,Health,West,High,2985.55,3146.71,Approved,Ngozi Dike,36,6,Yes
+POL-00443,4/13/2023,2023,April,Auto,South,Low,1410.77,1023.45,Rejected,Fatima Al-Hassan,67,3,Yes
+POL-00444,2/5/2024,2024,February,Auto,West,Medium,1933.24,0,No Claim,Adaeze Okonkwo,60,7,No
+POL-00445,10/15/2024,2024,October,Life,North,Medium,1580.32,0,No Claim,Yusuf Bello,26,7,No
+POL-00446,1/27/2023,2023,January,Travel,North,High,1136.83,1232.59,Approved,Yusuf Bello,51,3,Yes
+POL-00447,6/11/2024,2024,June,Travel,North,Low,616.34,0,No Claim,Adaeze Okonkwo,51,9,No
+POL-00448,6/18/2024,2024,June,Life,North,Medium,1535.36,0,No Claim,Amaka Obi,65,11,No
+POL-00449,4/20/2024,2024,April,Life,South,Low,1343.48,964.32,Approved,Adaeze Okonkwo,66,8,Yes
+POL-00450,8/26/2023,2023,August,Travel,North,Low,656.82,590.54,Approved,Yusuf Bello,59,8,Yes
+POL-00451,5/15/2024,2024,May,Travel,South,High,1103.18,1276.58,Pending,Amaka Obi,58,3,Yes
+POL-00452,8/16/2023,2023,August,Travel,West,Low,631.08,526.14,Rejected,Amaka Obi,35,2,Yes
+POL-00453,12/19/2023,2023,December,Home,South,High,2658.37,2725.18,Rejected,Ngozi Dike,66,9,Yes
+POL-00454,9/16/2024,2024,September,Health,West,Medium,2576.86,2694.97,Approved,Chukwudi Eze,64,9,Yes
+POL-00455,10/19/2023,2023,October,Health,West,High,3422.43,3611.81,Approved,Fatima Al-Hassan,55,11,Yes
+POL-00456,4/1/2023,2023,April,Travel,North,Low,723.99,0,No Claim,Adaeze Okonkwo,45,10,No
+POL-00457,8/31/2023,2023,August,Home,Central,High,2388.46,2705.91,Approved,Amaka Obi,59,9,Yes
+POL-00458,6/27/2023,2023,June,Life,North,Medium,1625.5,0,No Claim,Yusuf Bello,60,1,No
+POL-00459,4/24/2023,2023,April,Travel,Central,High,1004.65,0,No Claim,Adaeze Okonkwo,67,9,No
+POL-00460,8/3/2024,2024,August,Home,South,Medium,2036.4,2070.17,Rejected,Adaeze Okonkwo,39,12,Yes
+POL-00461,9/23/2024,2024,September,Travel,East,Low,640.33,560.86,Rejected,Yusuf Bello,37,4,Yes
+POL-00462,1/15/2024,2024,January,Travel,East,Medium,868.98,0,No Claim,Fatima Al-Hassan,63,11,No
+POL-00463,11/15/2024,2024,November,Health,Central,Low,2183.23,1568.42,Pending,Yusuf Bello,23,1,Yes
+POL-00464,9/17/2024,2024,September,Home,South,Low,1816.39,0,No Claim,Fatima Al-Hassan,72,1,No
+POL-00465,2/12/2024,2024,February,Life,Central,Medium,1368.29,1403.42,Approved,Yusuf Bello,63,2,Yes
+POL-00466,1/11/2024,2024,January,Life,South,Low,1242.48,1066.72,Approved,Adaeze Okonkwo,32,8,Yes
+POL-00467,5/4/2023,2023,May,Auto,West,High,2446.88,0,No Claim,Tunde Fashola,38,1,No
+POL-00468,11/8/2023,2023,November,Health,Central,Medium,2227.4,1936.47,Rejected,Chukwudi Eze,35,3,Yes
+POL-00469,1/16/2024,2024,January,Travel,Central,Medium,741.21,729.85,Approved,Chukwudi Eze,70,3,Yes
+POL-00470,12/18/2023,2023,December,Life,Central,High,1843.74,1916.52,Approved,Yusuf Bello,60,10,Yes
+POL-00471,5/26/2024,2024,May,Home,East,Medium,1803.02,0,No Claim,Amaka Obi,41,11,No
+POL-00472,10/5/2024,2024,October,Life,South,High,2044.23,2210.88,Approved,Amaka Obi,69,5,Yes
+POL-00473,2/5/2024,2024,February,Travel,Central,High,1083.84,1158.43,Approved,Chukwudi Eze,48,4,Yes
+POL-00474,6/6/2023,2023,June,Life,West,High,1849.98,0,No Claim,Tunde Fashola,47,12,No
+POL-00475,1/22/2023,2023,January,Travel,East,Low,670.37,0,No Claim,Amaka Obi,55,1,No
+POL-00476,2/4/2023,2023,February,Auto,Central,Medium,1864.01,1770.5,Approved,Emeka Nwachukwu,21,6,Yes
+POL-00477,4/4/2023,2023,April,Auto,West,Medium,1889.57,0,No Claim,Amaka Obi,52,6,No
+POL-00478,8/19/2024,2024,August,Travel,North,High,1068.38,1098.88,Approved,Yusuf Bello,66,12,Yes
+POL-00479,10/23/2023,2023,October,Travel,West,Medium,723.52,0,No Claim,Emeka Nwachukwu,43,11,No
+POL-00480,6/6/2023,2023,June,Health,North,Low,2030.33,1645.26,Approved,Fatima Al-Hassan,68,10,Yes
+POL-00481,5/13/2024,2024,May,Home,West,High,2552.02,3046.71,Approved,Ngozi Dike,34,12,Yes
+POL-00482,11/24/2024,2024,November,Home,South,High,2384.74,0,No Claim,Yusuf Bello,27,3,No
+POL-00483,1/24/2024,2024,January,Auto,South,Low,1409.03,0,No Claim,Ngozi Dike,59,12,No
+POL-00484,10/3/2023,2023,October,Travel,North,Medium,841.64,0,No Claim,Fatima Al-Hassan,38,6,No
+POL-00485,8/28/2024,2024,August,Travel,West,Medium,827.51,0,No Claim,Yusuf Bello,26,12,No
+POL-00486,11/1/2023,2023,November,Auto,Central,High,2443.2,2568.99,Approved,Amaka Obi,52,8,Yes
+POL-00487,8/4/2024,2024,August,Home,West,Low,1693.89,0,No Claim,Adaeze Okonkwo,25,1,No
+POL-00488,10/5/2023,2023,October,Travel,South,Low,643.58,517.07,Approved,Emeka Nwachukwu,44,10,Yes
+POL-00489,2/27/2024,2024,February,Health,Central,Low,1914.11,0,No Claim,Tunde Fashola,38,11,No
+POL-00490,10/4/2023,2023,October,Life,North,High,1993.28,2011.8,Pending,Ngozi Dike,53,7,Yes
+POL-00491,5/20/2023,2023,May,Health,Central,Medium,2432.45,0,No Claim,Fatima Al-Hassan,59,8,No
+POL-00492,12/1/2024,2024,December,Travel,East,High,1012.41,0,No Claim,Emeka Nwachukwu,60,5,No
+POL-00493,2/3/2024,2024,February,Travel,East,Medium,764.78,688.5,Rejected,Emeka Nwachukwu,43,12,Yes
+POL-00494,10/13/2023,2023,October,Life,East,High,1758.27,0,No Claim,Emeka Nwachukwu,49,4,No
+POL-00495,3/17/2024,2024,March,Travel,West,Low,625.27,556.92,Rejected,Tunde Fashola,34,10,Yes
+POL-00496,6/24/2023,2023,June,Health,Central,Low,2179.74,0,No Claim,Chukwudi Eze,60,12,No
+POL-00497,7/18/2023,2023,July,Auto,Central,High,2147.84,0,No Claim,Tunde Fashola,53,8,No
+POL-00498,8/17/2023,2023,August,Auto,North,Medium,1757.85,0,No Claim,Ngozi Dike,22,4,No
+POL-00499,10/23/2024,2024,October,Travel,Central,Low,716.83,0,No Claim,Amaka Obi,30,10,No
+POL-00500,1/20/2023,2023,January,Health,North,High,3270.67,3354.35,Approved,Yusuf Bello,42,6,Yes
